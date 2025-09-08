@@ -4,6 +4,7 @@ import { selectFilter } from '../../redux/filter/filter-selectors';
 
 export const selectAllLinkCards = store => store.linkCards.items;
 
+
 export const selectFavoriteLinkCards = createSelector(
   [selectAllLinkCards],
   linkCards => linkCards.filter(({ favorite }) => favorite)

@@ -6,7 +6,7 @@ import { pending, rejected } from '../../shared/functions/redux';
 
 const initialState = {
   user: {},
-  token: '',
+  token: "",
   isLogin: false,
   isLoading: false,
   error: null,
