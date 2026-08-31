@@ -9,7 +9,7 @@ import authReducer from './auth/auth-slice';
 const persistConfig = {
   key: 'root',
   storage,
-  whiteList: ["token"]
+  whitelist: ["token"]
 }
 
 const persistAuthReducer = persistReducer(persistConfig, authReducer);

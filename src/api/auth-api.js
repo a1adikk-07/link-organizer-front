@@ -1,7 +1,8 @@
 import axios from 'axios';
 
 const authInstance = axios.create({
-  baseURL: 'https://link-organizer-backend.onrender.com/api',
+  baseURL: 'http://localhost:4000/api',
+  // baseURL: 'https://link-organizer-backend.onrender.com/api',
 });
 
 const setToken = token => {

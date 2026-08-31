@@ -34,7 +34,7 @@ export const addLinkCard = createAsyncThunk(
         return normalizedTitle === normalizedCurrentTitle;
       });
       if (dublicate) {
-        alert(`Book with ${title} already in list`);
+        alert(`Card with ${title} already in list`);
         return false;
       }
     },
