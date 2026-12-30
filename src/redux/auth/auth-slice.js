@@ -38,7 +38,7 @@ const authSlice = createSlice({
       .addCase(current.pending, pending)
       .addCase(current.fulfilled, (state, { payload }) => {
         state.user = payload.user;
-        // state.isLogin = true;
+        state.isLogin = true;
         state.isLoading = false;
         state.error = null;
       })

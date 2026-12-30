@@ -7,7 +7,26 @@ export const requestFetchCards = async () => {
 };
 
 export const requestAddLinkCard = async body => {
-  const { data } = await authInstance.post('/LinkCards/', body);
+  const cardData = {
+    title: body.title,
+    firstLinkName: body.firstName,
+    firstLink: body.oneLink,
+    secondLinkName: body.secondName,
+    secondLink: body.twoLink,
+    thirdLinkName: body.thirdName,
+    thirdLink: body.threeLink,
+    fourthLinkName: body.fourthName,
+    fourthLink: body.fourLink,
+    favorite: body.favorite,
+  };
+
+  const { data } = await authInstance.post('/LinkCards/', cardData);
+
+  return data;
+};
+
+export const requestUpdateLinkCard = async (id, body) => {
+  const { data } = await authInstance.put(`/LinkCards/${id}`, body);
   return data;
 };
 
