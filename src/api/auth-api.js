@@ -7,11 +7,11 @@ const authInstance = axios.create({
 
 const setToken = token => {
   if (token) {
-    return authInstance.defaults.headers.authorization = `Bearer ${token}`;
+    authInstance.defaults.headers.common.Authorization = `Bearer ${token}`;
   } else {
-    return authInstance.defaults.headers.Authorization = null;
+    delete authInstance.defaults.headers.common.Authorization;
   }
-}
+};
 
 export const signupRequest = async body => {
   const { data } = await authInstance.post('/auth/signup', body);

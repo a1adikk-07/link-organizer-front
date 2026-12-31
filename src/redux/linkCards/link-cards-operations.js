@@ -41,6 +41,18 @@ export const addLinkCard = createAsyncThunk(
   }
 );
 
+export const updateLinkCard = createAsyncThunk(
+  'linkCards/update',
+  async ({ id, body }, { rejectWithValue }) => {
+    try {
+      const data = await linkCardsApi.requestUpdateLinkCard(id, body);
+      return data;
+    } catch (error) {
+      return rejectWithValue(error.response?.data?.message || error.message);
+    }
+  }
+);
+
 export const deleteLinkCard = createAsyncThunk(
   'linkCards/delete',
   async (id, { rejectWithValue }) => {

@@ -5,6 +5,7 @@ import { pending, rejected } from 'shared/functions/redux';
 import {
   fetchLinkCards,
   addLinkCard,
+  updateLinkCard,
   deleteLinkCard,
 } from './link-cards-operations';
 
@@ -32,6 +33,14 @@ const linkCardsSlice = createSlice({
         state.isLoading = false;
         state.items.push(payload);
       })
+      .addCase(updateLinkCard.pending, pending)
+      .addCase(updateLinkCard.fulfilled, (state, { payload }) => {
+        state.isLoading = false;
+        state.items = state.items.map(card =>
+          card._id === payload._id ? payload : card
+  );
+})
+.addCase(updateLinkCard.rejected, rejected)
       .addCase(deleteLinkCard.pending, pending)
       .addCase(deleteLinkCard.fulfilled, (state, { payload }) => {
         state.isLoading = false;

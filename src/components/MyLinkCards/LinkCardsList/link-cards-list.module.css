@@ -1,4 +1,201 @@
+
 .cardList {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  /* padding: 0;
+  margin: 0; */
+}
+
+.card {
+  box-sizing: border-box;
+  width: 380px;
+  min-width: 380px;
+  min-height: 264px;
+  height: auto;
+  padding-bottom: 60px;
+  border: 2px solid black;
+  border-radius: 20px;
+  list-style: none;
+  position: relative;
+}
+
+.cardsTitleDiv {
+  box-sizing: border-box;
+  background-color: #dadada;
+    margin-top: 16px;
+  margin-bottom: 12px;
+  width: 100%;
+  min-height: 40px;
+  padding: 4px 8px;
+}
+
+.cardsTitle {
+  font-size: 32px;
+  text-align: center;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.cardsList {
+  list-style: none;
+  padding: 0 15px;
+  margin: 0;
+}
+
+.link {
+  display: inline-block;
+  font-size: 26px;
+  font-weight: 500;
+  color: #53536c;
+  overflow-wrap: anywhere;
+}
+
+.linkRow {
+  margin-bottom: 8px;
+}
+
+.cardsDecor {
+  position: absolute;
+  bottom: 50px;
+  left: 7.5%;
+  width: 85%;
+  border: 1px dashed #9b9797;
+}
+
+.cardActions {
+  position: absolute;
+  bottom: 12px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.editButton,
+.deleteButton,
+.saveButton,
+.cancelButton {
+  cursor: pointer;
+  font-size: 18px;
+  padding: 5px 12px;
+}
+
+.editFields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  width: 100%;
+}
+
+.editFields input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 6px;
+  font-size: 14px;
+}
+
+.saveButton {
+  color: green;
+}
+
+.cancelButton {
+  color: red;
+}
+
+.favoriteLabel {
+  position: absolute;
+  bottom: 10px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.favoriteCheckbox {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.favoriteStar {
+  font-size: 30px;
+  line-height: 1;
+  color: #777;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.favoriteCheckbox:checked + .favoriteStar {
+  color: #f5b400;
+}
+
+.favoriteLabel:hover .favoriteStar {
+  transform: scale(1.15);
+}
+
+.favoriteCheckbox:focus-visible + .favoriteStar {
+  outline: 2px solid #777;
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.favoriteCheckbox:disabled + .favoriteStar {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+
+/*=======================gpt 1=================
+
+.cardActions {
+  position: absolute;
+  bottom: 12px;
+  right: 16px;
+  display: flex;
+  gap: 10px;
+}
+
+.editButton,
+.deleteButton,
+.saveButton,
+.cancelButton {
+  cursor: pointer;
+  font-size: 18px;
+  padding: 5px 12px;
+}
+
+.saveButton {
+  color: green;
+}
+
+.cancelButton {
+  color: red;
+}
+
+.editFields {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 5px;
+}
+
+.editFields input {
+  min-width: 0;
+  width: 45%;
+  padding: 4px;
+  font-size: 14px;
+}
+
+.linkRow {
+  margin-bottom: 5px;
+}
+
+/*=======================DEFAULT==================
+
+/* .cardList {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
@@ -8,7 +205,6 @@
 .card {
   min-width: 380px;
   height: 264px;
-  /* padding: 15px 25px 40px 25px; */
   border: 2px solid black;
   border-radius: 20px;
   list-style: none;
@@ -49,4 +245,4 @@
   bottom: 16px;
   right: 16px;
   font-size: 18px;
-}
+}  */
