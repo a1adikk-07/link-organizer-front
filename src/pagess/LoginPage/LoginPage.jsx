@@ -1,4 +1,5 @@
 import { useDispatch, useSelector } from 'react-redux';
+import GoogleTestButton from 'components/GoogleTestButton/GoogleTestButton';
 // import { Navigate } from 'react-router-dom';
 
 import {
@@ -29,6 +30,7 @@ const LoginPage = () => {
             <h1>Log in page</h1>  
             {authLoading && <p>...Register in progress</p>}
             <LoginForm onSubmit={handleSignin} />
+            <GoogleTestButton />
             {authError && <p style={{ color: 'red' }}>{authError}</p>}
       </div>
       </main>
